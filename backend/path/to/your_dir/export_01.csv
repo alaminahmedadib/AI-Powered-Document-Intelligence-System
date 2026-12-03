@@ -1,0 +1,12 @@
+Invoice Number,Invoice Date,Supplier,Customer,Currency,Description,Qty,Unit Price,Line Total,Subtotal,Tax,Total
+INV-2024-0049,2024-06-22,Kestrel Industrial,Umbrella Retail,USD,LED panel,10.0,11.84,118.4,2458.08,122.9,2580.98
+INV-2024-0049,2024-06-22,Kestrel Industrial,Umbrella Retail,USD,Freight service,7.0,90.7,634.9,2458.08,122.9,2580.98
+INV-2024-0049,2024-06-22,Kestrel Industrial,Umbrella Retail,USD,Packaging tape,14.0,16.43,230.02,2458.08,122.9,2580.98
+INV-2024-0049,2024-06-22,Kestrel Industrial,Umbrella Retail,USD,Steel bolts M8,8.0,120.79,966.32,2458.08,122.9,2580.98
+INV-2024-0049,2024-06-22,Kestrel Industrial,Umbrella Retail,USD,Safety gloves,12.0,42.37,508.44,2458.08,122.9,2580.98
+INV-2024-0050,2024-05-15,Orion Components GmbH,Globex Corporation,EUR,Steel bolts M8,7.0,90.23,631.61,1335.6,106.85,1442.45
+INV-2024-0050,2024-05-15,Orion Components GmbH,Globex Corporation,EUR,Copper wire 2mm,7.0,57.49,402.43,1335.6,106.85,1442.45
+INV-2024-0050,2024-05-15,Orion Components GmbH,Globex Corporation,EUR,Office chairs,7.0,43.08,301.56,1335.6,106.85,1442.45
+INV-2024-0051,2024-07-31,Acme Supplies Ltd,Globex Corporation,EUR,Freight service,2.0,170.88,341.76,1252.06,100.16,1352.22
+INV-2024-0051,2024-07-31,Acme Supplies Ltd,Globex Corporation,EUR,Safety gloves,5.0,166.1,830.5,1252.06,100.16,1352.22
+INV-2024-0051,2024-07-31,Acme Supplies Ltd,Globex Corporation,EUR,Laptop stand,2.0,39.9,79.8,1252.06,100.16,1352.22

@@ -1,0 +1,2 @@
+# Optional: real semantic embeddings (downloads ~90MB model on first run)
+sentence-transformers==3.3.1

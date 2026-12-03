@@ -1,0 +1,514 @@
+{
+ "summary": {
+  "extractor": "LLM (claude-sonnet-5-5) + rule fallback",
+  "files_total": 41,
+  "valid_files": 37,
+  "document_success_rate_pct": 100.0,
+  "document_failure_rate_pct": 0.0,
+  "unhandled_crashes": 0,
+  "corrupt_files_rejected_gracefully": "4/4",
+  "invoices_expected": 55,
+  "invoices_found_pct": 100.0,
+  "invoice_fully_correct_pct": 92.7,
+  "line_item_precision_pct": 98.9,
+  "line_item_recall_pct": 98.9,
+  "line_item_f1_pct": 98.9,
+  "validation_error_detection_pct": 100.0,
+  "clean_docs_flagged_for_review_pct": 0.0,
+  "time_ms_mean": 3270,
+  "time_ms_median": 2245,
+  "time_ms_p95": 8352,
+  "total_wall_s": 121.0
+ },
+ "field_accuracy_overall": {
+  "invoice_number": 100.0,
+  "invoice_date": 94.5,
+  "supplier_name": 100.0,
+  "customer_name": 98.2,
+  "subtotal": 100.0,
+  "tax": 100.0,
+  "total": 100.0,
+  "currency": 100.0
+ },
+ "field_accuracy_by_kind": {
+  "pdf_digital": {
+   "invoice_number": 100.0,
+   "invoice_date": 88.2,
+   "supplier_name": 100.0,
+   "customer_name": 100.0,
+   "subtotal": 100.0,
+   "tax": 100.0,
+   "total": 100.0,
+   "currency": 100.0
+  },
+  "csv": {
+   "invoice_number": 100.0,
+   "invoice_date": 100.0,
+   "supplier_name": 100.0,
+   "customer_name": 100.0,
+   "subtotal": 100.0,
+   "tax": 100.0,
+   "total": 100.0,
+   "currency": 100.0
+  },
+  "xlsx": {
+   "invoice_number": 100.0,
+   "invoice_date": 100.0,
+   "supplier_name": 100.0,
+   "customer_name": 100.0,
+   "subtotal": 100.0,
+   "tax": 100.0,
+   "total": 100.0,
+   "currency": 100.0
+  },
+  "image": {
+   "invoice_number": 100.0,
+   "invoice_date": 92.3,
+   "supplier_name": 100.0,
+   "customer_name": 92.3,
+   "subtotal": 100.0,
+   "tax": 100.0,
+   "total": 100.0,
+   "currency": 100.0
+  }
+ },
+ "time_by_kind": {
+  "pdf_digital": {
+   "n": 15,
+   "mean_ms": 3013,
+   "max_ms": 16282
+  },
+  "csv": {
+   "n": 3,
+   "mean_ms": 13,
+   "max_ms": 29
+  },
+  "xlsx": {
+   "n": 6,
+   "mean_ms": 36,
+   "max_ms": 115
+  },
+  "image": {
+   "n": 13,
+   "mean_ms": 5811,
+   "max_ms": 8826
+  }
+ },
+ "files": {
+  "corrupt.pdf": {
+   "status": "failed: PDF is corrupted or encrypted: Unexpected EOF",
+   "ms": 0
+  },
+  "digital_00.pdf": {
+   "status": "ok",
+   "ms": 2908,
+   "method": "llm",
+   "all_correct": true,
+   "extra_invoices": 0,
+   "expected_codes": [],
+   "got_codes": []
+  },
+  "digital_01.pdf": {
+   "status": "ok",
+   "ms": 1604,
+   "method": "llm",
+   "all_correct": true,
+   "extra_invoices": 0,
+   "expected_codes": [],
+   "got_codes": []
+  },
+  "digital_02.pdf": {
+   "status": "ok",
+   "ms": 1466,
+   "method": "llm",
+   "all_correct": true,
+   "extra_invoices": 0,
+   "expected_codes": [],
+   "got_codes": []
+  },
+  "digital_03.pdf": {
+   "status": "ok",
+   "ms": 1545,
+   "method": "llm",
+   "all_correct": true,
+   "extra_invoices": 0,
+   "expected_codes": [],
+   "got_codes": []
+  },
+  "digital_04.pdf": {
+   "status": "ok",
+   "ms": 2245,
+   "method": "llm",
+   "all_correct": true,
+   "extra_invoices": 0,
+   "expected_codes": [
+    "TOTAL_MISMATCH"
+   ],
+   "got_codes": [
+    "TOTAL_MISMATCH"
+   ]
+  },
+  "digital_05.pdf": {
+   "status": "ok",
+   "ms": 1976,
+   "method": "llm",
+   "all_correct": true,
+   "extra_invoices": 0,
+   "expected_codes": [
+    "SUBTOTAL_MISMATCH"
+   ],
+   "got_codes": [
+    "SUBTOTAL_MISMATCH"
+   ]
+  },
+  "digital_06.pdf": {
+   "status": "ok",
+   "ms": 1567,
+   "method": "llm",
+   "all_correct": true,
+   "extra_invoices": 0,
+   "expected_codes": [
+    "LINE_ITEM_MISMATCH"
+   ],
+   "got_codes": [
+    "LINE_ITEM_MISMATCH"
+   ]
+  },
+  "digital_07.pdf": {
+   "status": "ok",
+   "ms": 1864,
+   "method": "llm",
+   "all_correct": true,
+   "extra_invoices": 0,
+   "expected_codes": [
+    "MISSING_FIELD"
+   ],
+   "got_codes": [
+    "MISSING_FIELD"
+   ]
+  },
+  "digital_08.pdf": {
+   "status": "ok",
+   "ms": 2721,
+   "method": "llm",
+   "all_correct": false,
+   "extra_invoices": 0,
+   "expected_codes": [],
+   "got_codes": [
+    "LOW_CONFIDENCE"
+   ]
+  },
+  "digital_09.pdf": {
+   "status": "ok",
+   "ms": 1787,
+   "method": "llm",
+   "all_correct": true,
+   "extra_invoices": 0,
+   "expected_codes": [],
+   "got_codes": []
+  },
+  "digital_10.pdf": {
+   "status": "ok",
+   "ms": 2054,
+   "method": "llm",
+   "all_correct": true,
+   "extra_invoices": 0,
+   "expected_codes": [],
+   "got_codes": []
+  },
+  "digital_11.pdf": {
+   "status": "ok",
+   "ms": 2876,
+   "method": "llm",
+   "all_correct": true,
+   "extra_invoices": 0,
+   "expected_codes": [],
+   "got_codes": []
+  },
+  "digital_12.pdf": {
+   "status": "ok",
+   "ms": 2403,
+   "method": "llm",
+   "all_correct": true,
+   "extra_invoices": 0,
+   "expected_codes": [
+    "TOTAL_MISMATCH"
+   ],
+   "got_codes": [
+    "TOTAL_MISMATCH"
+   ]
+  },
+  "digital_13.pdf": {
+   "status": "ok",
+   "ms": 1895,
+   "method": "llm",
+   "all_correct": true,
+   "extra_invoices": 0,
+   "expected_codes": [
+    "SUBTOTAL_MISMATCH"
+   ],
+   "got_codes": [
+    "SUBTOTAL_MISMATCH"
+   ]
+  },
+  "empty.csv": {
+   "status": "failed: File is empty",
+   "ms": 0
+  },
+  "export_00.csv": {
+   "status": "ok",
+   "ms": 29,
+   "method": "table",
+   "all_correct": true,
+   "extra_invoices": 0,
+   "expected_codes": [],
+   "got_codes": []
+  },
+  "export_00.xlsx": {
+   "status": "ok",
+   "ms": 115,
+   "method": "table",
+   "all_correct": true,
+   "extra_invoices": 0,
+   "expected_codes": [],
+   "got_codes": []
+  },
+  "export_01.csv": {
+   "status": "ok",
+   "ms": 4,
+   "method": "table",
+   "all_correct": true,
+   "extra_invoices": 0,
+   "expected_codes": [],
+   "got_codes": []
+  },
+  "export_01.xlsx": {
+   "status": "ok",
+   "ms": 12,
+   "method": "table",
+   "all_correct": true,
+   "extra_invoices": 0,
+   "expected_codes": [],
+   "got_codes": []
+  },
+  "export_02.csv": {
+   "status": "ok",
+   "ms": 6,
+   "method": "table",
+   "all_correct": true,
+   "extra_invoices": 0,
+   "expected_codes": [],
+   "got_codes": []
+  },
+  "export_02.xlsx": {
+   "status": "ok",
+   "ms": 16,
+   "method": "table",
+   "all_correct": true,
+   "extra_invoices": 0,
+   "expected_codes": [
+    "TOTAL_MISMATCH"
+   ],
+   "got_codes": [
+    "TOTAL_MISMATCH"
+   ]
+  },
+  "export_03.xlsx": {
+   "status": "ok",
+   "ms": 16,
+   "method": "table",
+   "all_correct": true,
+   "extra_invoices": 0,
+   "expected_codes": [
+    "SUBTOTAL_MISMATCH",
+    "TOTAL_MISMATCH"
+   ],
+   "got_codes": [
+    "SUBTOTAL_MISMATCH",
+    "TOTAL_MISMATCH"
+   ]
+  },
+  "export_04.xlsx": {
+   "status": "ok",
+   "ms": 17,
+   "method": "table",
+   "all_correct": true,
+   "extra_invoices": 0,
+   "expected_codes": [
+    "LINE_ITEM_MISMATCH",
+    "SUBTOTAL_MISMATCH",
+    "TOTAL_MISMATCH"
+   ],
+   "got_codes": [
+    "LINE_ITEM_MISMATCH",
+    "SUBTOTAL_MISMATCH",
+    "TOTAL_MISMATCH"
+   ]
+  },
+  "fake.png": {
+   "status": "failed: File content does not match its '.png' extension (looks like text); it may be corrupted or renamed",
+   "ms": 0
+  },
+  "multi_invoice.pdf": {
+   "status": "ok",
+   "ms": 16282,
+   "method": "llm",
+   "all_correct": false,
+   "extra_invoices": 0,
+   "expected_codes": [],
+   "got_codes": [
+    "LOW_CONFIDENCE"
+   ]
+  },
+  "photo_00.jpg": {
+   "status": "ok",
+   "ms": 6912,
+   "method": "llm",
+   "all_correct": true,
+   "extra_invoices": 0,
+   "expected_codes": [],
+   "got_codes": []
+  },
+  "photo_01.jpg": {
+   "status": "ok",
+   "ms": 3759,
+   "method": "llm",
+   "all_correct": true,
+   "extra_invoices": 0,
+   "expected_codes": [],
+   "got_codes": []
+  },
+  "photo_02.jpg": {
+   "status": "ok",
+   "ms": 8352,
+   "method": "llm",
+   "all_correct": true,
+   "extra_invoices": 0,
+   "expected_codes": [],
+   "got_codes": []
+  },
+  "photo_03.jpg": {
+   "status": "ok",
+   "ms": 2623,
+   "method": "llm",
+   "all_correct": false,
+   "extra_invoices": 0,
+   "expected_codes": [],
+   "got_codes": []
+  },
+  "scan_00.png": {
+   "status": "ok",
+   "ms": 6027,
+   "method": "llm",
+   "all_correct": true,
+   "extra_invoices": 0,
+   "expected_codes": [],
+   "got_codes": []
+  },
+  "scan_01.png": {
+   "status": "ok",
+   "ms": 5228,
+   "method": "llm",
+   "all_correct": true,
+   "extra_invoices": 0,
+   "expected_codes": [],
+   "got_codes": []
+  },
+  "scan_02.png": {
+   "status": "ok",
+   "ms": 5583,
+   "method": "llm",
+   "all_correct": false,
+   "extra_invoices": 0,
+   "expected_codes": [
+    "TOTAL_MISMATCH"
+   ],
+   "got_codes": [
+    "TOTAL_MISMATCH"
+   ]
+  },
+  "scan_03.png": {
+   "status": "ok",
+   "ms": 5371,
+   "method": "llm",
+   "all_correct": true,
+   "extra_invoices": 0,
+   "expected_codes": [
+    "SUBTOTAL_MISMATCH"
+   ],
+   "got_codes": [
+    "SUBTOTAL_MISMATCH"
+   ]
+  },
+  "scan_04.png": {
+   "status": "ok",
+   "ms": 5556,
+   "method": "llm",
+   "all_correct": true,
+   "extra_invoices": 0,
+   "expected_codes": [
+    "LINE_ITEM_MISMATCH"
+   ],
+   "got_codes": [
+    "LINE_ITEM_MISMATCH"
+   ]
+  },
+  "scan_05.png": {
+   "status": "ok",
+   "ms": 2988,
+   "method": "llm",
+   "all_correct": true,
+   "extra_invoices": 0,
+   "expected_codes": [
+    "MISSING_FIELD"
+   ],
+   "got_codes": [
+    "MISSING_FIELD"
+   ]
+  },
+  "scan_06.png": {
+   "status": "ok",
+   "ms": 8826,
+   "method": "llm",
+   "all_correct": true,
+   "extra_invoices": 0,
+   "expected_codes": [],
+   "got_codes": []
+  },
+  "scan_07.png": {
+   "status": "ok",
+   "ms": 6770,
+   "method": "llm",
+   "all_correct": true,
+   "extra_invoices": 0,
+   "expected_codes": [],
+   "got_codes": []
+  },
+  "scan_tiff.tiff": {
+   "status": "ok",
+   "ms": 7551,
+   "method": "llm",
+   "all_correct": true,
+   "extra_invoices": 0,
+   "expected_codes": [],
+   "got_codes": []
+  },
+  "truncated.png": {
+   "status": "failed: Image is corrupted or unreadable: image file is truncated",
+   "ms": 2
+  },
+  "zz_dup_of_multi.xlsx": {
+   "status": "ok",
+   "ms": 42,
+   "method": "table",
+   "all_correct": true,
+   "extra_invoices": 0,
+   "expected_codes": [
+    "DUPLICATE_INVOICE"
+   ],
+   "got_codes": [
+    "DUPLICATE_INVOICE"
+   ]
+  }
+ }
+}

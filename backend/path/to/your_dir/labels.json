@@ -1,0 +1,2098 @@
+{
+ "digital_00.pdf": {
+  "kind": "pdf_digital",
+  "expect_failure": false,
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0001",
+    "invoice_date": "2024-08-10",
+    "supplier_name": "Kestrel Industrial",
+    "customer_name": "Globex Corporation",
+    "subtotal": 1255.5,
+    "tax": 62.77,
+    "total": 1318.27,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "Laptop stand",
+      "quantity": 18.0,
+      "unit_price": 18.76,
+      "amount": 337.68
+     },
+     {
+      "description": "Steel bolts M8",
+      "quantity": 19.0,
+      "unit_price": 12.32,
+      "amount": 234.08
+     },
+     {
+      "description": "Office chairs",
+      "quantity": 17.0,
+      "unit_price": 40.22,
+      "amount": 683.74
+     }
+    ]
+   }
+  ],
+  "expected_codes": []
+ },
+ "digital_01.pdf": {
+  "kind": "pdf_digital",
+  "expect_failure": false,
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0002",
+    "invoice_date": "2024-10-22",
+    "supplier_name": "Kestrel Industrial",
+    "customer_name": "Globex Corporation",
+    "subtotal": 980.96,
+    "tax": 49.05,
+    "total": 1030.01,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "LED panel",
+      "quantity": 2.0,
+      "unit_price": 149.18,
+      "amount": 298.36
+     },
+     {
+      "description": "Laptop stand",
+      "quantity": 4.0,
+      "unit_price": 170.65,
+      "amount": 682.6
+     }
+    ]
+   }
+  ],
+  "expected_codes": []
+ },
+ "digital_02.pdf": {
+  "kind": "pdf_digital",
+  "expect_failure": false,
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0003",
+    "invoice_date": "2024-10-13",
+    "supplier_name": "Blue Harbor Logistics",
+    "customer_name": "Globex Corporation",
+    "subtotal": 1179.56,
+    "tax": 117.96,
+    "total": 1297.52,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "LED panel",
+      "quantity": 10.0,
+      "unit_price": 76.61,
+      "amount": 766.1
+     },
+     {
+      "description": "Printer paper A4",
+      "quantity": 18.0,
+      "unit_price": 22.97,
+      "amount": 413.46
+     }
+    ]
+   }
+  ],
+  "expected_codes": []
+ },
+ "digital_03.pdf": {
+  "kind": "pdf_digital",
+  "expect_failure": false,
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0004",
+    "invoice_date": "2024-08-26",
+    "supplier_name": "Pioneer Foods Inc",
+    "customer_name": "Umbrella Retail",
+    "subtotal": 2278.09,
+    "tax": 227.81,
+    "total": 2505.9,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "Cleaning supplies",
+      "quantity": 19.0,
+      "unit_price": 12.61,
+      "amount": 239.59
+     },
+     {
+      "description": "Office chairs",
+      "quantity": 7.0,
+      "unit_price": 90.36,
+      "amount": 632.52
+     },
+     {
+      "description": "LED panel",
+      "quantity": 18.0,
+      "unit_price": 78.11,
+      "amount": 1405.98
+     }
+    ]
+   }
+  ],
+  "expected_codes": []
+ },
+ "digital_04.pdf": {
+  "kind": "pdf_digital",
+  "expect_failure": false,
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0005",
+    "invoice_date": "2024-03-01",
+    "supplier_name": "Kestrel Industrial",
+    "customer_name": "Initech LLC",
+    "subtotal": 4376.43,
+    "tax": 218.82,
+    "total": 4605.25,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "Printer paper A4",
+      "quantity": 19.0,
+      "unit_price": 55.44,
+      "amount": 1053.36
+     },
+     {
+      "description": "Freight service",
+      "quantity": 16.0,
+      "unit_price": 157.77,
+      "amount": 2524.32
+     },
+     {
+      "description": "Office chairs",
+      "quantity": 15.0,
+      "unit_price": 53.25,
+      "amount": 798.75
+     }
+    ]
+   }
+  ],
+  "expected_codes": [
+   "TOTAL_MISMATCH"
+  ]
+ },
+ "digital_05.pdf": {
+  "kind": "pdf_digital",
+  "expect_failure": false,
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0006",
+    "invoice_date": "2024-10-31",
+    "supplier_name": "Pioneer Foods Inc",
+    "customer_name": "Wayne Holdings",
+    "subtotal": 3813.95,
+    "tax": 381.39,
+    "total": 4195.34,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "Safety gloves",
+      "quantity": 3.0,
+      "unit_price": 138.09,
+      "amount": 414.27
+     },
+     {
+      "description": "Laptop stand",
+      "quantity": 19.0,
+      "unit_price": 142.46,
+      "amount": 2706.74
+     },
+     {
+      "description": "Steel bolts M8",
+      "quantity": 11.0,
+      "unit_price": 62.54,
+      "amount": 687.94
+     }
+    ]
+   }
+  ],
+  "expected_codes": [
+   "SUBTOTAL_MISMATCH"
+  ]
+ },
+ "digital_06.pdf": {
+  "kind": "pdf_digital",
+  "expect_failure": false,
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0007",
+    "invoice_date": "2024-10-22",
+    "supplier_name": "Pioneer Foods Inc",
+    "customer_name": "Umbrella Retail",
+    "subtotal": 2062.52,
+    "tax": 206.25,
+    "total": 2268.77,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "Office chairs",
+      "quantity": 16.0,
+      "unit_price": 126.07,
+      "amount": 2024.12
+     },
+     {
+      "description": "Copper wire 2mm",
+      "quantity": 3.0,
+      "unit_price": 12.8,
+      "amount": 38.4
+     }
+    ]
+   }
+  ],
+  "expected_codes": [
+   "LINE_ITEM_MISMATCH"
+  ]
+ },
+ "digital_07.pdf": {
+  "kind": "pdf_digital",
+  "expect_failure": false,
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0008",
+    "invoice_date": null,
+    "supplier_name": "Orion Components GmbH",
+    "customer_name": "Initech LLC",
+    "subtotal": 1632.76,
+    "tax": 326.55,
+    "total": 1959.31,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "Cleaning supplies",
+      "quantity": 20.0,
+      "unit_price": 22.84,
+      "amount": 456.8
+     },
+     {
+      "description": "Steel bolts M8",
+      "quantity": 2.0,
+      "unit_price": 40.84,
+      "amount": 81.68
+     },
+     {
+      "description": "Safety gloves",
+      "quantity": 10.0,
+      "unit_price": 25.02,
+      "amount": 250.2
+     },
+     {
+      "description": "Printer paper A4",
+      "quantity": 8.0,
+      "unit_price": 72.83,
+      "amount": 582.64
+     },
+     {
+      "description": "Office chairs",
+      "quantity": 16.0,
+      "unit_price": 16.34,
+      "amount": 261.44
+     }
+    ]
+   }
+  ],
+  "expected_codes": [
+   "MISSING_FIELD"
+  ]
+ },
+ "digital_08.pdf": {
+  "kind": "pdf_digital",
+  "expect_failure": false,
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0009",
+    "invoice_date": "2024-01-03",
+    "supplier_name": "Blue Harbor Logistics",
+    "customer_name": "Stark Manufacturing",
+    "subtotal": 988.24,
+    "tax": 98.82,
+    "total": 1087.06,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "Laptop stand",
+      "quantity": 5.0,
+      "unit_price": 16.77,
+      "amount": 83.85
+     },
+     {
+      "description": "Cleaning supplies",
+      "quantity": 5.0,
+      "unit_price": 43.29,
+      "amount": 216.45
+     },
+     {
+      "description": "Packaging tape",
+      "quantity": 8.0,
+      "unit_price": 4.15,
+      "amount": 33.2
+     },
+     {
+      "description": "Office chairs",
+      "quantity": 19.0,
+      "unit_price": 34.46,
+      "amount": 654.74
+     }
+    ]
+   }
+  ],
+  "expected_codes": []
+ },
+ "digital_09.pdf": {
+  "kind": "pdf_digital",
+  "expect_failure": false,
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0010",
+    "invoice_date": "2024-11-20",
+    "supplier_name": "Kestrel Industrial",
+    "customer_name": "Globex Corporation",
+    "subtotal": 5307.01,
+    "tax": 1061.4,
+    "total": 6368.41,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "Packaging tape",
+      "quantity": 17.0,
+      "unit_price": 171.14,
+      "amount": 2909.38
+     },
+     {
+      "description": "Cleaning supplies",
+      "quantity": 2.0,
+      "unit_price": 83.28,
+      "amount": 166.56
+     },
+     {
+      "description": "Printer paper A4",
+      "quantity": 18.0,
+      "unit_price": 71.84,
+      "amount": 1293.12
+     },
+     {
+      "description": "LED panel",
+      "quantity": 13.0,
+      "unit_price": 72.15,
+      "amount": 937.95
+     }
+    ]
+   }
+  ],
+  "expected_codes": []
+ },
+ "digital_10.pdf": {
+  "kind": "pdf_digital",
+  "expect_failure": false,
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0011",
+    "invoice_date": "2024-10-17",
+    "supplier_name": "Blue Harbor Logistics",
+    "customer_name": "Wayne Holdings",
+    "subtotal": 356.62,
+    "tax": 17.83,
+    "total": 374.45,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Freight service",
+      "quantity": 6.0,
+      "unit_price": 21.57,
+      "amount": 129.42
+     },
+     {
+      "description": "Safety gloves",
+      "quantity": 20.0,
+      "unit_price": 11.36,
+      "amount": 227.2
+     }
+    ]
+   }
+  ],
+  "expected_codes": []
+ },
+ "digital_11.pdf": {
+  "kind": "pdf_digital",
+  "expect_failure": false,
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0012",
+    "invoice_date": "2024-08-26",
+    "supplier_name": "Pioneer Foods Inc",
+    "customer_name": "Stark Manufacturing",
+    "subtotal": 3046.14,
+    "tax": 609.23,
+    "total": 3655.37,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Packaging tape",
+      "quantity": 7.0,
+      "unit_price": 111.3,
+      "amount": 779.1
+     },
+     {
+      "description": "Steel bolts M8",
+      "quantity": 5.0,
+      "unit_price": 114.92,
+      "amount": 574.6
+     },
+     {
+      "description": "Office chairs",
+      "quantity": 12.0,
+      "unit_price": 109.21,
+      "amount": 1310.52
+     },
+     {
+      "description": "Laptop stand",
+      "quantity": 16.0,
+      "unit_price": 23.87,
+      "amount": 381.92
+     }
+    ]
+   }
+  ],
+  "expected_codes": []
+ },
+ "digital_12.pdf": {
+  "kind": "pdf_digital",
+  "expect_failure": false,
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0013",
+    "invoice_date": "2024-09-21",
+    "supplier_name": "Acme Supplies Ltd",
+    "customer_name": "Initech LLC",
+    "subtotal": 3864.22,
+    "tax": 309.14,
+    "total": 4183.36,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "Printer paper A4",
+      "quantity": 11.0,
+      "unit_price": 133.78,
+      "amount": 1471.58
+     },
+     {
+      "description": "Office chairs",
+      "quantity": 16.0,
+      "unit_price": 149.54,
+      "amount": 2392.64
+     }
+    ]
+   }
+  ],
+  "expected_codes": [
+   "TOTAL_MISMATCH"
+  ]
+ },
+ "digital_13.pdf": {
+  "kind": "pdf_digital",
+  "expect_failure": false,
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0014",
+    "invoice_date": "2024-09-29",
+    "supplier_name": "Delta Print Works",
+    "customer_name": "Initech LLC",
+    "subtotal": 2559.07,
+    "tax": 204.73,
+    "total": 2763.8,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "Printer paper A4",
+      "quantity": 17.0,
+      "unit_price": 55.06,
+      "amount": 936.02
+     },
+     {
+      "description": "LED panel",
+      "quantity": 3.0,
+      "unit_price": 125.92,
+      "amount": 377.76
+     },
+     {
+      "description": "Steel bolts M8",
+      "quantity": 9.0,
+      "unit_price": 94.27,
+      "amount": 848.43
+     },
+     {
+      "description": "Laptop stand",
+      "quantity": 6.0,
+      "unit_price": 65.31,
+      "amount": 391.86
+     }
+    ]
+   }
+  ],
+  "expected_codes": [
+   "SUBTOTAL_MISMATCH"
+  ]
+ },
+ "multi_invoice.pdf": {
+  "kind": "pdf_digital",
+  "expect_failure": false,
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0015",
+    "invoice_date": "2024-05-12",
+    "supplier_name": "Summit Office Products",
+    "customer_name": "Wayne Holdings",
+    "subtotal": 2387.06,
+    "tax": 477.41,
+    "total": 2864.47,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "Freight service",
+      "quantity": 7.0,
+      "unit_price": 94.14,
+      "amount": 658.98
+     },
+     {
+      "description": "Laptop stand",
+      "quantity": 12.0,
+      "unit_price": 132.12,
+      "amount": 1585.44
+     },
+     {
+      "description": "Packaging tape",
+      "quantity": 1.0,
+      "unit_price": 142.64,
+      "amount": 142.64
+     }
+    ]
+   },
+   {
+    "invoice_number": "INV-2024-0016",
+    "invoice_date": "2024-11-25",
+    "supplier_name": "Northwind Traders",
+    "customer_name": "Globex Corporation",
+    "subtotal": 10308.38,
+    "tax": 1030.84,
+    "total": 11339.22,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "Cleaning supplies",
+      "quantity": 8.0,
+      "unit_price": 85.67,
+      "amount": 685.36
+     },
+     {
+      "description": "Packaging tape",
+      "quantity": 11.0,
+      "unit_price": 38.38,
+      "amount": 422.18
+     },
+     {
+      "description": "Office chairs",
+      "quantity": 20.0,
+      "unit_price": 177.37,
+      "amount": 3547.4
+     },
+     {
+      "description": "Safety gloves",
+      "quantity": 20.0,
+      "unit_price": 151.6,
+      "amount": 3032.0
+     },
+     {
+      "description": "Steel bolts M8",
+      "quantity": 16.0,
+      "unit_price": 163.84,
+      "amount": 2621.44
+     }
+    ]
+   },
+   {
+    "invoice_number": "INV-2024-0017",
+    "invoice_date": "2024-03-06",
+    "supplier_name": "Acme Supplies Ltd",
+    "customer_name": "Initech LLC",
+    "subtotal": 1682.59,
+    "tax": 134.61,
+    "total": 1817.2,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "Safety gloves",
+      "quantity": 11.0,
+      "unit_price": 17.44,
+      "amount": 191.84
+     },
+     {
+      "description": "Printer paper A4",
+      "quantity": 13.0,
+      "unit_price": 84.44,
+      "amount": 1097.72
+     },
+     {
+      "description": "Laptop stand",
+      "quantity": 3.0,
+      "unit_price": 131.01,
+      "amount": 393.03
+     }
+    ]
+   }
+  ],
+  "expected_codes": []
+ },
+ "scan_00.png": {
+  "kind": "image",
+  "expect_failure": false,
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0018",
+    "invoice_date": "2024-01-15",
+    "supplier_name": "Orion Components GmbH",
+    "customer_name": "Initech LLC",
+    "subtotal": 2422.49,
+    "tax": 193.8,
+    "total": 2616.29,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "Printer paper A4",
+      "quantity": 18.0,
+      "unit_price": 25.32,
+      "amount": 455.76
+     },
+     {
+      "description": "Safety gloves",
+      "quantity": 1.0,
+      "unit_price": 144.29,
+      "amount": 144.29
+     },
+     {
+      "description": "Cleaning supplies",
+      "quantity": 4.0,
+      "unit_price": 95.73,
+      "amount": 382.92
+     },
+     {
+      "description": "Office chairs",
+      "quantity": 5.0,
+      "unit_price": 79.22,
+      "amount": 396.1
+     },
+     {
+      "description": "Copper wire 2mm",
+      "quantity": 7.0,
+      "unit_price": 149.06,
+      "amount": 1043.42
+     }
+    ]
+   }
+  ],
+  "expected_codes": []
+ },
+ "scan_01.png": {
+  "kind": "image",
+  "expect_failure": false,
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0019",
+    "invoice_date": "2024-09-13",
+    "supplier_name": "Blue Harbor Logistics",
+    "customer_name": "Wayne Holdings",
+    "subtotal": 3384.12,
+    "tax": 676.82,
+    "total": 4060.94,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "Packaging tape",
+      "quantity": 18.0,
+      "unit_price": 76.58,
+      "amount": 1378.44
+     },
+     {
+      "description": "Cleaning supplies",
+      "quantity": 5.0,
+      "unit_price": 12.84,
+      "amount": 64.2
+     },
+     {
+      "description": "Copper wire 2mm",
+      "quantity": 12.0,
+      "unit_price": 161.79,
+      "amount": 1941.48
+     }
+    ]
+   }
+  ],
+  "expected_codes": []
+ },
+ "scan_02.png": {
+  "kind": "image",
+  "expect_failure": false,
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0020",
+    "invoice_date": "2024-11-12",
+    "supplier_name": "Northwind Traders",
+    "customer_name": "Wayne Holdings",
+    "subtotal": 217.4,
+    "tax": 43.48,
+    "total": 270.88,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Safety gloves",
+      "quantity": 20.0,
+      "unit_price": 2.7,
+      "amount": 54.0
+     },
+     {
+      "description": "Printer paper A4",
+      "quantity": 5.0,
+      "unit_price": 32.68,
+      "amount": 163.4
+     }
+    ]
+   }
+  ],
+  "expected_codes": [
+   "TOTAL_MISMATCH"
+  ]
+ },
+ "scan_03.png": {
+  "kind": "image",
+  "expect_failure": false,
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0021",
+    "invoice_date": "2024-02-02",
+    "supplier_name": "Pioneer Foods Inc",
+    "customer_name": "Umbrella Retail",
+    "subtotal": 1189.37,
+    "tax": 59.47,
+    "total": 1248.84,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "LED panel",
+      "quantity": 4.0,
+      "unit_price": 159.21,
+      "amount": 636.84
+     },
+     {
+      "description": "Packaging tape",
+      "quantity": 2.0,
+      "unit_price": 46.23,
+      "amount": 92.46
+     },
+     {
+      "description": "Safety gloves",
+      "quantity": 9.0,
+      "unit_price": 9.51,
+      "amount": 85.59
+     },
+     {
+      "description": "Laptop stand",
+      "quantity": 4.0,
+      "unit_price": 92.37,
+      "amount": 369.48
+     }
+    ]
+   }
+  ],
+  "expected_codes": [
+   "SUBTOTAL_MISMATCH"
+  ]
+ },
+ "scan_04.png": {
+  "kind": "image",
+  "expect_failure": false,
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0022",
+    "invoice_date": "2024-08-17",
+    "supplier_name": "Blue Harbor Logistics",
+    "customer_name": "Stark Manufacturing",
+    "subtotal": 7072.71,
+    "tax": 565.82,
+    "total": 7638.53,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "Copper wire 2mm",
+      "quantity": 17.0,
+      "unit_price": 169.59,
+      "amount": 2890.03
+     },
+     {
+      "description": "Safety gloves",
+      "quantity": 17.0,
+      "unit_price": 158.02,
+      "amount": 2686.34
+     },
+     {
+      "description": "LED panel",
+      "quantity": 9.0,
+      "unit_price": 166.26,
+      "amount": 1496.34
+     }
+    ]
+   }
+  ],
+  "expected_codes": [
+   "LINE_ITEM_MISMATCH"
+  ]
+ },
+ "scan_05.png": {
+  "kind": "image",
+  "expect_failure": false,
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0023",
+    "invoice_date": null,
+    "supplier_name": "Kestrel Industrial",
+    "customer_name": "Stark Manufacturing",
+    "subtotal": 3672.33,
+    "tax": 293.79,
+    "total": 3966.12,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Safety gloves",
+      "quantity": 14.0,
+      "unit_price": 15.02,
+      "amount": 210.28
+     },
+     {
+      "description": "Cleaning supplies",
+      "quantity": 10.0,
+      "unit_price": 141.54,
+      "amount": 1415.4
+     },
+     {
+      "description": "Office chairs",
+      "quantity": 5.0,
+      "unit_price": 169.23,
+      "amount": 846.15
+     },
+     {
+      "description": "LED panel",
+      "quantity": 12.0,
+      "unit_price": 27.45,
+      "amount": 329.4
+     },
+     {
+      "description": "Packaging tape",
+      "quantity": 5.0,
+      "unit_price": 174.22,
+      "amount": 871.1
+     }
+    ]
+   }
+  ],
+  "expected_codes": [
+   "MISSING_FIELD"
+  ]
+ },
+ "scan_06.png": {
+  "kind": "image",
+  "expect_failure": false,
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0024",
+    "invoice_date": "2024-08-13",
+    "supplier_name": "Acme Supplies Ltd",
+    "customer_name": "Stark Manufacturing",
+    "subtotal": 1616.93,
+    "tax": 323.39,
+    "total": 1940.32,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Printer paper A4",
+      "quantity": 11.0,
+      "unit_price": 76.99,
+      "amount": 846.89
+     },
+     {
+      "description": "Laptop stand",
+      "quantity": 12.0,
+      "unit_price": 58.7,
+      "amount": 704.4
+     },
+     {
+      "description": "LED panel",
+      "quantity": 12.0,
+      "unit_price": 5.47,
+      "amount": 65.64
+     }
+    ]
+   }
+  ],
+  "expected_codes": []
+ },
+ "scan_07.png": {
+  "kind": "image",
+  "expect_failure": false,
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0025",
+    "invoice_date": "2024-08-04",
+    "supplier_name": "Orion Components GmbH",
+    "customer_name": "Stark Manufacturing",
+    "subtotal": 1849.81,
+    "tax": 147.98,
+    "total": 1997.79,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "LED panel",
+      "quantity": 8.0,
+      "unit_price": 174.96,
+      "amount": 1399.68
+     },
+     {
+      "description": "Office chairs",
+      "quantity": 4.0,
+      "unit_price": 16.96,
+      "amount": 67.84
+     },
+     {
+      "description": "Packaging tape",
+      "quantity": 9.0,
+      "unit_price": 9.05,
+      "amount": 81.45
+     },
+     {
+      "description": "Laptop stand",
+      "quantity": 6.0,
+      "unit_price": 50.14,
+      "amount": 300.84
+     }
+    ]
+   }
+  ],
+  "expected_codes": []
+ },
+ "photo_00.jpg": {
+  "kind": "image",
+  "expect_failure": false,
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0026",
+    "invoice_date": "2024-08-20",
+    "supplier_name": "Acme Supplies Ltd",
+    "customer_name": "Umbrella Retail",
+    "subtotal": 993.87,
+    "tax": 49.69,
+    "total": 1043.56,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Cleaning supplies",
+      "quantity": 6.0,
+      "unit_price": 77.71,
+      "amount": 466.26
+     },
+     {
+      "description": "Office chairs",
+      "quantity": 3.0,
+      "unit_price": 49.87,
+      "amount": 149.61
+     },
+     {
+      "description": "Copper wire 2mm",
+      "quantity": 1.0,
+      "unit_price": 114.93,
+      "amount": 114.93
+     },
+     {
+      "description": "Steel bolts M8",
+      "quantity": 9.0,
+      "unit_price": 16.91,
+      "amount": 152.19
+     },
+     {
+      "description": "Packaging tape",
+      "quantity": 8.0,
+      "unit_price": 13.86,
+      "amount": 110.88
+     }
+    ]
+   }
+  ],
+  "expected_codes": []
+ },
+ "photo_01.jpg": {
+  "kind": "image",
+  "expect_failure": false,
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0027",
+    "invoice_date": "2024-08-16",
+    "supplier_name": "Blue Harbor Logistics",
+    "customer_name": "Umbrella Retail",
+    "subtotal": 5342.33,
+    "tax": 534.23,
+    "total": 5876.56,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "Copper wire 2mm",
+      "quantity": 8.0,
+      "unit_price": 168.99,
+      "amount": 1351.92
+     },
+     {
+      "description": "Printer paper A4",
+      "quantity": 6.0,
+      "unit_price": 48.62,
+      "amount": 291.72
+     },
+     {
+      "description": "Steel bolts M8",
+      "quantity": 6.0,
+      "unit_price": 37.91,
+      "amount": 227.46
+     },
+     {
+      "description": "Packaging tape",
+      "quantity": 10.0,
+      "unit_price": 113.9,
+      "amount": 1139.0
+     },
+     {
+      "description": "Cleaning supplies",
+      "quantity": 17.0,
+      "unit_price": 137.19,
+      "amount": 2332.23
+     }
+    ]
+   }
+  ],
+  "expected_codes": []
+ },
+ "photo_02.jpg": {
+  "kind": "image",
+  "expect_failure": false,
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0028",
+    "invoice_date": "2024-09-20",
+    "supplier_name": "Pioneer Foods Inc",
+    "customer_name": "Initech LLC",
+    "subtotal": 1706.81,
+    "tax": 136.54,
+    "total": 1843.35,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "Copper wire 2mm",
+      "quantity": 1.0,
+      "unit_price": 5.28,
+      "amount": 5.28
+     },
+     {
+      "description": "Steel bolts M8",
+      "quantity": 17.0,
+      "unit_price": 100.09,
+      "amount": 1701.53
+     }
+    ]
+   }
+  ],
+  "expected_codes": []
+ },
+ "photo_03.jpg": {
+  "kind": "image",
+  "expect_failure": false,
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0029",
+    "invoice_date": "2024-04-20",
+    "supplier_name": "Summit Office Products",
+    "customer_name": "Umbrella Retail",
+    "subtotal": 4981.44,
+    "tax": 498.14,
+    "total": 5479.58,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "Laptop stand",
+      "quantity": 18.0,
+      "unit_price": 150.56,
+      "amount": 2710.08
+     },
+     {
+      "description": "Safety gloves",
+      "quantity": 13.0,
+      "unit_price": 174.72,
+      "amount": 2271.36
+     }
+    ]
+   }
+  ],
+  "expected_codes": []
+ },
+ "scan_tiff.tiff": {
+  "kind": "image",
+  "expect_failure": false,
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0030",
+    "invoice_date": "2024-09-16",
+    "supplier_name": "Orion Components GmbH",
+    "customer_name": "Wayne Holdings",
+    "subtotal": 764.81,
+    "tax": 152.96,
+    "total": 917.77,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Laptop stand",
+      "quantity": 5.0,
+      "unit_price": 4.54,
+      "amount": 22.7
+     },
+     {
+      "description": "Cleaning supplies",
+      "quantity": 9.0,
+      "unit_price": 78.67,
+      "amount": 708.03
+     },
+     {
+      "description": "Steel bolts M8",
+      "quantity": 2.0,
+      "unit_price": 17.04,
+      "amount": 34.08
+     }
+    ]
+   }
+  ],
+  "expected_codes": []
+ },
+ "export_00.xlsx": {
+  "kind": "xlsx",
+  "expect_failure": false,
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0031",
+    "invoice_date": "2024-06-07",
+    "supplier_name": "Summit Office Products",
+    "customer_name": "Umbrella Retail",
+    "subtotal": 4332.67,
+    "tax": 216.63,
+    "total": 4549.3,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Steel bolts M8",
+      "quantity": 9.0,
+      "unit_price": 81.36,
+      "amount": 732.24
+     },
+     {
+      "description": "Safety gloves",
+      "quantity": 9.0,
+      "unit_price": 66.82,
+      "amount": 601.38
+     },
+     {
+      "description": "Printer paper A4",
+      "quantity": 11.0,
+      "unit_price": 175.13,
+      "amount": 1926.43
+     },
+     {
+      "description": "Office chairs",
+      "quantity": 18.0,
+      "unit_price": 59.59,
+      "amount": 1072.62
+     }
+    ]
+   },
+   {
+    "invoice_number": "INV-2024-0032",
+    "invoice_date": "2024-07-20",
+    "supplier_name": "Acme Supplies Ltd",
+    "customer_name": "Umbrella Retail",
+    "subtotal": 2854.81,
+    "tax": 142.74,
+    "total": 2997.55,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Laptop stand",
+      "quantity": 17.0,
+      "unit_price": 118.77,
+      "amount": 2019.09
+     },
+     {
+      "description": "Office chairs",
+      "quantity": 8.0,
+      "unit_price": 91.84,
+      "amount": 734.72
+     },
+     {
+      "description": "Safety gloves",
+      "quantity": 1.0,
+      "unit_price": 18.17,
+      "amount": 18.17
+     },
+     {
+      "description": "Printer paper A4",
+      "quantity": 3.0,
+      "unit_price": 27.61,
+      "amount": 82.83
+     }
+    ]
+   },
+   {
+    "invoice_number": "INV-2024-0033",
+    "invoice_date": "2024-01-23",
+    "supplier_name": "Kestrel Industrial",
+    "customer_name": "Wayne Holdings",
+    "subtotal": 3317.28,
+    "tax": 265.38,
+    "total": 3582.66,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "Office chairs",
+      "quantity": 20.0,
+      "unit_price": 71.33,
+      "amount": 1426.6
+     },
+     {
+      "description": "LED panel",
+      "quantity": 11.0,
+      "unit_price": 130.28,
+      "amount": 1433.08
+     },
+     {
+      "description": "Printer paper A4",
+      "quantity": 16.0,
+      "unit_price": 28.6,
+      "amount": 457.6
+     }
+    ]
+   }
+  ],
+  "expected_codes": []
+ },
+ "export_01.xlsx": {
+  "kind": "xlsx",
+  "expect_failure": false,
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0034",
+    "invoice_date": "2024-07-11",
+    "supplier_name": "Pioneer Foods Inc",
+    "customer_name": "Wayne Holdings",
+    "subtotal": 599.7,
+    "tax": 29.98,
+    "total": 629.68,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "Packaging tape",
+      "quantity": 3.0,
+      "unit_price": 7.55,
+      "amount": 22.65
+     },
+     {
+      "description": "Freight service",
+      "quantity": 5.0,
+      "unit_price": 115.41,
+      "amount": 577.05
+     }
+    ]
+   },
+   {
+    "invoice_number": "INV-2024-0035",
+    "invoice_date": "2024-09-26",
+    "supplier_name": "Northwind Traders",
+    "customer_name": "Stark Manufacturing",
+    "subtotal": 2943.21,
+    "tax": 147.16,
+    "total": 3090.37,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "LED panel",
+      "quantity": 16.0,
+      "unit_price": 48.96,
+      "amount": 783.36
+     },
+     {
+      "description": "Freight service",
+      "quantity": 15.0,
+      "unit_price": 143.99,
+      "amount": 2159.85
+     }
+    ]
+   },
+   {
+    "invoice_number": "INV-2024-0036",
+    "invoice_date": "2024-02-09",
+    "supplier_name": "Blue Harbor Logistics",
+    "customer_name": "Umbrella Retail",
+    "subtotal": 5230.38,
+    "tax": 418.43,
+    "total": 5648.81,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Freight service",
+      "quantity": 15.0,
+      "unit_price": 89.92,
+      "amount": 1348.8
+     },
+     {
+      "description": "Packaging tape",
+      "quantity": 13.0,
+      "unit_price": 15.66,
+      "amount": 203.58
+     },
+     {
+      "description": "LED panel",
+      "quantity": 10.0,
+      "unit_price": 138.52,
+      "amount": 1385.2
+     },
+     {
+      "description": "Cleaning supplies",
+      "quantity": 20.0,
+      "unit_price": 114.64,
+      "amount": 2292.8
+     }
+    ]
+   }
+  ],
+  "expected_codes": []
+ },
+ "export_02.xlsx": {
+  "kind": "xlsx",
+  "expect_failure": false,
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0037",
+    "invoice_date": "2024-08-26",
+    "supplier_name": "Northwind Traders",
+    "customer_name": "Wayne Holdings",
+    "subtotal": 2436.21,
+    "tax": 487.24,
+    "total": 2923.45,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "Packaging tape",
+      "quantity": 2.0,
+      "unit_price": 88.47,
+      "amount": 176.94
+     },
+     {
+      "description": "Printer paper A4",
+      "quantity": 4.0,
+      "unit_price": 125.21,
+      "amount": 500.84
+     },
+     {
+      "description": "Steel bolts M8",
+      "quantity": 16.0,
+      "unit_price": 53.77,
+      "amount": 860.32
+     },
+     {
+      "description": "Freight service",
+      "quantity": 17.0,
+      "unit_price": 52.83,
+      "amount": 898.11
+     }
+    ]
+   },
+   {
+    "invoice_number": "INV-2024-0038",
+    "invoice_date": "2024-05-17",
+    "supplier_name": "Kestrel Industrial",
+    "customer_name": "Initech LLC",
+    "subtotal": 3800.44,
+    "tax": 760.09,
+    "total": 4560.53,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "Safety gloves",
+      "quantity": 10.0,
+      "unit_price": 83.7,
+      "amount": 837.0
+     },
+     {
+      "description": "Steel bolts M8",
+      "quantity": 17.0,
+      "unit_price": 174.32,
+      "amount": 2963.44
+     }
+    ]
+   },
+   {
+    "invoice_number": "INV-2024-0039",
+    "invoice_date": "2024-02-27",
+    "supplier_name": "Delta Print Works",
+    "customer_name": "Initech LLC",
+    "subtotal": 2091.31,
+    "tax": 209.13,
+    "total": 2310.44,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Printer paper A4",
+      "quantity": 9.0,
+      "unit_price": 171.59,
+      "amount": 1544.31
+     },
+     {
+      "description": "LED panel",
+      "quantity": 5.0,
+      "unit_price": 109.4,
+      "amount": 547.0
+     }
+    ]
+   }
+  ],
+  "expected_codes": [
+   "TOTAL_MISMATCH"
+  ]
+ },
+ "export_03.xlsx": {
+  "kind": "xlsx",
+  "expect_failure": false,
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0040",
+    "invoice_date": "2024-04-10",
+    "supplier_name": "Acme Supplies Ltd",
+    "customer_name": "Umbrella Retail",
+    "subtotal": 3940.55,
+    "tax": 197.03,
+    "total": 4137.58,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "Steel bolts M8",
+      "quantity": 15.0,
+      "unit_price": 74.16,
+      "amount": 1112.4
+     },
+     {
+      "description": "Printer paper A4",
+      "quantity": 5.0,
+      "unit_price": 76.08,
+      "amount": 380.4
+     },
+     {
+      "description": "Packaging tape",
+      "quantity": 13.0,
+      "unit_price": 58.26,
+      "amount": 757.38
+     },
+     {
+      "description": "Freight service",
+      "quantity": 11.0,
+      "unit_price": 2.31,
+      "amount": 25.41
+     },
+     {
+      "description": "Cleaning supplies",
+      "quantity": 11.0,
+      "unit_price": 151.36,
+      "amount": 1664.96
+     }
+    ]
+   },
+   {
+    "invoice_number": "INV-2024-0041",
+    "invoice_date": "2024-05-23",
+    "supplier_name": "Northwind Traders",
+    "customer_name": "Globex Corporation",
+    "subtotal": 2207.54,
+    "tax": 110.38,
+    "total": 2327.92,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "Laptop stand",
+      "quantity": 19.0,
+      "unit_price": 15.6,
+      "amount": 296.4
+     },
+     {
+      "description": "Packaging tape",
+      "quantity": 14.0,
+      "unit_price": 136.51,
+      "amount": 1911.14
+     }
+    ]
+   },
+   {
+    "invoice_number": "INV-2024-0042",
+    "invoice_date": "2024-10-10",
+    "supplier_name": "Summit Office Products",
+    "customer_name": "Globex Corporation",
+    "subtotal": 4926.78,
+    "tax": 985.36,
+    "total": 5912.14,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "Freight service",
+      "quantity": 17.0,
+      "unit_price": 58.18,
+      "amount": 989.06
+     },
+     {
+      "description": "Copper wire 2mm",
+      "quantity": 12.0,
+      "unit_price": 141.76,
+      "amount": 1701.12
+     },
+     {
+      "description": "Laptop stand",
+      "quantity": 14.0,
+      "unit_price": 159.4,
+      "amount": 2231.6
+     }
+    ]
+   }
+  ],
+  "expected_codes": [
+   "TOTAL_MISMATCH",
+   "SUBTOTAL_MISMATCH"
+  ]
+ },
+ "export_04.xlsx": {
+  "kind": "xlsx",
+  "expect_failure": false,
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0043",
+    "invoice_date": "2024-03-02",
+    "supplier_name": "Blue Harbor Logistics",
+    "customer_name": "Initech LLC",
+    "subtotal": 3320.67,
+    "tax": 664.13,
+    "total": 3994.8,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "Safety gloves",
+      "quantity": 18.0,
+      "unit_price": 24.66,
+      "amount": 443.88
+     },
+     {
+      "description": "Printer paper A4",
+      "quantity": 16.0,
+      "unit_price": 75.85,
+      "amount": 1213.6
+     },
+     {
+      "description": "Copper wire 2mm",
+      "quantity": 10.0,
+      "unit_price": 55.0,
+      "amount": 550.0
+     },
+     {
+      "description": "Freight service",
+      "quantity": 9.0,
+      "unit_price": 74.31,
+      "amount": 668.79
+     },
+     {
+      "description": "Steel bolts M8",
+      "quantity": 8.0,
+      "unit_price": 55.55,
+      "amount": 444.4
+     }
+    ]
+   },
+   {
+    "invoice_number": "INV-2024-0044",
+    "invoice_date": "2024-01-11",
+    "supplier_name": "Kestrel Industrial",
+    "customer_name": "Stark Manufacturing",
+    "subtotal": 1828.64,
+    "tax": 146.29,
+    "total": 1974.93,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "LED panel",
+      "quantity": 14.0,
+      "unit_price": 26.85,
+      "amount": 375.9
+     },
+     {
+      "description": "Freight service",
+      "quantity": 7.0,
+      "unit_price": 45.45,
+      "amount": 318.15
+     },
+     {
+      "description": "Safety gloves",
+      "quantity": 6.0,
+      "unit_price": 62.87,
+      "amount": 377.22
+     },
+     {
+      "description": "Printer paper A4",
+      "quantity": 3.0,
+      "unit_price": 58.83,
+      "amount": 176.49
+     },
+     {
+      "description": "Packaging tape",
+      "quantity": 12.0,
+      "unit_price": 47.99,
+      "amount": 575.88
+     }
+    ]
+   },
+   {
+    "invoice_number": "INV-2024-0045",
+    "invoice_date": "2024-02-17",
+    "supplier_name": "Orion Components GmbH",
+    "customer_name": "Initech LLC",
+    "subtotal": 4120.29,
+    "tax": 329.62,
+    "total": 4449.91,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "Laptop stand",
+      "quantity": 2.0,
+      "unit_price": 90.67,
+      "amount": 188.34
+     },
+     {
+      "description": "Copper wire 2mm",
+      "quantity": 19.0,
+      "unit_price": 174.25,
+      "amount": 3310.75
+     },
+     {
+      "description": "Cleaning supplies",
+      "quantity": 5.0,
+      "unit_price": 124.24,
+      "amount": 621.2
+     }
+    ]
+   }
+  ],
+  "expected_codes": [
+   "TOTAL_MISMATCH",
+   "SUBTOTAL_MISMATCH",
+   "LINE_ITEM_MISMATCH"
+  ]
+ },
+ "export_00.csv": {
+  "kind": "csv",
+  "expect_failure": false,
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0046",
+    "invoice_date": "2024-05-07",
+    "supplier_name": "Northwind Traders",
+    "customer_name": "Initech LLC",
+    "subtotal": 9419.27,
+    "tax": 1883.85,
+    "total": 11303.12,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "Laptop stand",
+      "quantity": 14.0,
+      "unit_price": 128.29,
+      "amount": 1796.06
+     },
+     {
+      "description": "Copper wire 2mm",
+      "quantity": 16.0,
+      "unit_price": 174.35,
+      "amount": 2789.6
+     },
+     {
+      "description": "Steel bolts M8",
+      "quantity": 16.0,
+      "unit_price": 2.03,
+      "amount": 32.48
+     },
+     {
+      "description": "Office chairs",
+      "quantity": 13.0,
+      "unit_price": 167.58,
+      "amount": 2178.54
+     },
+     {
+      "description": "Safety gloves",
+      "quantity": 17.0,
+      "unit_price": 154.27,
+      "amount": 2622.59
+     }
+    ]
+   },
+   {
+    "invoice_number": "INV-2024-0047",
+    "invoice_date": "2024-10-18",
+    "supplier_name": "Acme Supplies Ltd",
+    "customer_name": "Umbrella Retail",
+    "subtotal": 2666.29,
+    "tax": 213.3,
+    "total": 2879.59,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "Safety gloves",
+      "quantity": 18.0,
+      "unit_price": 140.28,
+      "amount": 2525.04
+     },
+     {
+      "description": "Office chairs",
+      "quantity": 1.0,
+      "unit_price": 141.25,
+      "amount": 141.25
+     }
+    ]
+   },
+   {
+    "invoice_number": "INV-2024-0048",
+    "invoice_date": "2024-08-23",
+    "supplier_name": "Orion Components GmbH",
+    "customer_name": "Umbrella Retail",
+    "subtotal": 1273.06,
+    "tax": 127.31,
+    "total": 1400.37,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "LED panel",
+      "quantity": 3.0,
+      "unit_price": 55.46,
+      "amount": 166.38
+     },
+     {
+      "description": "Laptop stand",
+      "quantity": 19.0,
+      "unit_price": 36.12,
+      "amount": 686.28
+     },
+     {
+      "description": "Office chairs",
+      "quantity": 9.0,
+      "unit_price": 41.8,
+      "amount": 376.2
+     },
+     {
+      "description": "Steel bolts M8",
+      "quantity": 20.0,
+      "unit_price": 2.21,
+      "amount": 44.2
+     }
+    ]
+   }
+  ],
+  "expected_codes": []
+ },
+ "export_01.csv": {
+  "kind": "csv",
+  "expect_failure": false,
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0049",
+    "invoice_date": "2024-06-22",
+    "supplier_name": "Kestrel Industrial",
+    "customer_name": "Umbrella Retail",
+    "subtotal": 2458.08,
+    "tax": 122.9,
+    "total": 2580.98,
+    "currency": "USD",
+    "line_items": [
+     {
+      "description": "LED panel",
+      "quantity": 10.0,
+      "unit_price": 11.84,
+      "amount": 118.4
+     },
+     {
+      "description": "Freight service",
+      "quantity": 7.0,
+      "unit_price": 90.7,
+      "amount": 634.9
+     },
+     {
+      "description": "Packaging tape",
+      "quantity": 14.0,
+      "unit_price": 16.43,
+      "amount": 230.02
+     },
+     {
+      "description": "Steel bolts M8",
+      "quantity": 8.0,
+      "unit_price": 120.79,
+      "amount": 966.32
+     },
+     {
+      "description": "Safety gloves",
+      "quantity": 12.0,
+      "unit_price": 42.37,
+      "amount": 508.44
+     }
+    ]
+   },
+   {
+    "invoice_number": "INV-2024-0050",
+    "invoice_date": "2024-05-15",
+    "supplier_name": "Orion Components GmbH",
+    "customer_name": "Globex Corporation",
+    "subtotal": 1335.6,
+    "tax": 106.85,
+    "total": 1442.45,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "Steel bolts M8",
+      "quantity": 7.0,
+      "unit_price": 90.23,
+      "amount": 631.61
+     },
+     {
+      "description": "Copper wire 2mm",
+      "quantity": 7.0,
+      "unit_price": 57.49,
+      "amount": 402.43
+     },
+     {
+      "description": "Office chairs",
+      "quantity": 7.0,
+      "unit_price": 43.08,
+      "amount": 301.56
+     }
+    ]
+   },
+   {
+    "invoice_number": "INV-2024-0051",
+    "invoice_date": "2024-07-31",
+    "supplier_name": "Acme Supplies Ltd",
+    "customer_name": "Globex Corporation",
+    "subtotal": 1252.06,
+    "tax": 100.16,
+    "total": 1352.22,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "Freight service",
+      "quantity": 2.0,
+      "unit_price": 170.88,
+      "amount": 341.76
+     },
+     {
+      "description": "Safety gloves",
+      "quantity": 5.0,
+      "unit_price": 166.1,
+      "amount": 830.5
+     },
+     {
+      "description": "Laptop stand",
+      "quantity": 2.0,
+      "unit_price": 39.9,
+      "amount": 79.8
+     }
+    ]
+   }
+  ],
+  "expected_codes": []
+ },
+ "export_02.csv": {
+  "kind": "csv",
+  "expect_failure": false,
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0052",
+    "invoice_date": "2024-01-02",
+    "supplier_name": "Northwind Traders",
+    "customer_name": "Umbrella Retail",
+    "subtotal": 5508.37,
+    "tax": 275.42,
+    "total": 5783.79,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "Cleaning supplies",
+      "quantity": 7.0,
+      "unit_price": 35.02,
+      "amount": 245.14
+     },
+     {
+      "description": "Office chairs",
+      "quantity": 17.0,
+      "unit_price": 134.84,
+      "amount": 2292.28
+     },
+     {
+      "description": "LED panel",
+      "quantity": 2.0,
+      "unit_price": 57.51,
+      "amount": 115.02
+     },
+     {
+      "description": "Safety gloves",
+      "quantity": 13.0,
+      "unit_price": 151.36,
+      "amount": 1967.68
+     },
+     {
+      "description": "Printer paper A4",
+      "quantity": 11.0,
+      "unit_price": 80.75,
+      "amount": 888.25
+     }
+    ]
+   },
+   {
+    "invoice_number": "INV-2024-0053",
+    "invoice_date": "2024-01-16",
+    "supplier_name": "Kestrel Industrial",
+    "customer_name": "Initech LLC",
+    "subtotal": 5718.23,
+    "tax": 1143.65,
+    "total": 6861.88,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "Office chairs",
+      "quantity": 10.0,
+      "unit_price": 148.32,
+      "amount": 1483.2
+     },
+     {
+      "description": "LED panel",
+      "quantity": 14.0,
+      "unit_price": 17.62,
+      "amount": 246.68
+     },
+     {
+      "description": "Freight service",
+      "quantity": 16.0,
+      "unit_price": 36.84,
+      "amount": 589.44
+     },
+     {
+      "description": "Safety gloves",
+      "quantity": 18.0,
+      "unit_price": 165.67,
+      "amount": 2982.06
+     },
+     {
+      "description": "Printer paper A4",
+      "quantity": 7.0,
+      "unit_price": 59.55,
+      "amount": 416.85
+     }
+    ]
+   },
+   {
+    "invoice_number": "INV-2024-0054",
+    "invoice_date": "2024-11-06",
+    "supplier_name": "Delta Print Works",
+    "customer_name": "Umbrella Retail",
+    "subtotal": 292.6,
+    "tax": 14.63,
+    "total": 307.23,
+    "currency": "EUR",
+    "line_items": [
+     {
+      "description": "Laptop stand",
+      "quantity": 15.0,
+      "unit_price": 13.14,
+      "amount": 197.1
+     },
+     {
+      "description": "Steel bolts M8",
+      "quantity": 2.0,
+      "unit_price": 47.75,
+      "amount": 95.5
+     }
+    ]
+   }
+  ],
+  "expected_codes": []
+ },
+ "zz_dup_of_multi.xlsx": {
+  "kind": "xlsx",
+  "expect_failure": false,
+  "invoices": [
+   {
+    "invoice_number": "INV-2024-0015",
+    "invoice_date": "2024-05-12",
+    "supplier_name": "Summit Office Products",
+    "customer_name": "Wayne Holdings",
+    "subtotal": 2387.06,
+    "tax": 477.41,
+    "total": 2864.47,
+    "currency": "GBP",
+    "line_items": [
+     {
+      "description": "Freight service",
+      "quantity": 7.0,
+      "unit_price": 94.14,
+      "amount": 658.98
+     },
+     {
+      "description": "Laptop stand",
+      "quantity": 12.0,
+      "unit_price": 132.12,
+      "amount": 1585.44
+     },
+     {
+      "description": "Packaging tape",
+      "quantity": 1.0,
+      "unit_price": 142.64,
+      "amount": 142.64
+     }
+    ]
+   }
+  ],
+  "expected_codes": [
+   "DUPLICATE_INVOICE"
+  ]
+ },
+ "corrupt.pdf": {
+  "kind": "corrupt",
+  "expect_failure": true,
+  "invoices": [],
+  "expected_codes": []
+ },
+ "empty.csv": {
+  "kind": "corrupt",
+  "expect_failure": true,
+  "invoices": [],
+  "expected_codes": []
+ },
+ "fake.png": {
+  "kind": "corrupt",
+  "expect_failure": true,
+  "invoices": [],
+  "expected_codes": []
+ },
+ "truncated.png": {
+  "kind": "corrupt",
+  "expect_failure": true,
+  "invoices": [],
+  "expected_codes": []
+ }
+}

@@ -1,0 +1,12 @@
+Invoice Number;Invoice Date;Supplier;Customer;Currency;Description;Qty;Unit Price;Line Total;Subtotal;Tax;Total
+INV-2024-0046;2024-05-07;Northwind Traders;Initech LLC;EUR;Laptop stand;14.0;128.29;1796.06;9419.27;1883.85;11303.12
+INV-2024-0046;2024-05-07;Northwind Traders;Initech LLC;EUR;Copper wire 2mm;16.0;174.35;2789.6;9419.27;1883.85;11303.12
+INV-2024-0046;2024-05-07;Northwind Traders;Initech LLC;EUR;Steel bolts M8;16.0;2.03;32.48;9419.27;1883.85;11303.12
+INV-2024-0046;2024-05-07;Northwind Traders;Initech LLC;EUR;Office chairs;13.0;167.58;2178.54;9419.27;1883.85;11303.12
+INV-2024-0046;2024-05-07;Northwind Traders;Initech LLC;EUR;Safety gloves;17.0;154.27;2622.59;9419.27;1883.85;11303.12
+INV-2024-0047;2024-10-18;Acme Supplies Ltd;Umbrella Retail;USD;Safety gloves;18.0;140.28;2525.04;2666.29;213.3;2879.59
+INV-2024-0047;2024-10-18;Acme Supplies Ltd;Umbrella Retail;USD;Office chairs;1.0;141.25;141.25;2666.29;213.3;2879.59
+INV-2024-0048;2024-08-23;Orion Components GmbH;Umbrella Retail;GBP;LED panel;3.0;55.46;166.38;1273.06;127.31;1400.37
+INV-2024-0048;2024-08-23;Orion Components GmbH;Umbrella Retail;GBP;Laptop stand;19.0;36.12;686.28;1273.06;127.31;1400.37
+INV-2024-0048;2024-08-23;Orion Components GmbH;Umbrella Retail;GBP;Office chairs;9.0;41.8;376.2;1273.06;127.31;1400.37
+INV-2024-0048;2024-08-23;Orion Components GmbH;Umbrella Retail;GBP;Steel bolts M8;20.0;2.21;44.2;1273.06;127.31;1400.37
