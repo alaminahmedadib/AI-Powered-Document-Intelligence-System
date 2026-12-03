@@ -1,4 +1,4 @@
-here is my current readme.md, # AI-Powered Document Intelligence System
+# AI-Powered Document Intelligence System
 
 Upload invoices (PDF, JPG, PNG, TIFF, XLSX, XLS, CSV) → text / OCR / spreadsheet parsing → structured JSON extraction (LLM + rules, grounded, never invented) → validation & cross-document checks → searchable (keyword + semantic) with a review UI.
 
@@ -98,6 +98,8 @@ curl -F "files=@invoice.pdf" -F "files=@sheet.xlsx" -H "X-API-Key: $API_KEY" htt
 - **Scalability** – stateless API, N workers, Postgres indexes, streaming uploads. **Security** – see ARCHITECTURE.md.
 
 ## Recording the walkthrough (suggested script, ~5 min)
+Watch a short end-to-end walkthrough of the system architecture, multi-format extraction, validation guardrails, and evaluation metrics:
+- **[Watch Walkthrough Video on Google Drive](https://drive.google.com/file/d/1ImC6__0Okcj-qDwYoEuAJ8g3id19o1yl/view?usp=sharing)**
 1. `docker compose up` (or Option B) → show UI. 2. Upload `backend/eval/dataset/*` (mix of PDF/PNG/XLSX/CSV + corrupt files) → watch progress. 3. Open a clean invoice → fields + confidence. 4. Open a `needs_review` one → Validation tab, fix the total → issue disappears, History shows the correction. 5. Show a `failed` file → Reprocess. 6. Search: keyword (`INV-2024-0003`), semantic, filters. 7. Show `pytest` and `docs/EVALUATION_REPORT.md`.
 
 ## Known limits (be upfront in your write-up)
